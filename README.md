@@ -39,3 +39,5 @@ It will not raise the ceiling. A playbook transfers procedure, not reasoning dep
 ## Making it yours
 
 The highest-value improvement left is not more editing — it is evidence. Run your model on real tasks with Fabler loaded. When it misbehaves despite a rule existing, that rule needs sharpening: promote it into the quick reference, or give it a bad/good example pair. When a rule never fires in your stack, cut it; every surviving line should earn its tokens. Treat SKILL.md the way you treat code — change it when observed behavior, not taste, says to.
+
+By Samir Sengupta: https://www.samcodeman.com
